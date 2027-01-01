@@ -488,15 +488,15 @@ class WelcomeScreen : Screen {
         Spacer(Modifier.height(16.dp))
 
         var likeR18 by remember {
-            mutableStateOf(true)
+            mutableStateOf(!AppConfig.filterR18)
         }
 
         var likeR18G by remember {
-            mutableStateOf(true)
+            mutableStateOf(!AppConfig.filterR18G)
         }
 
         var likeAI by remember {
-            mutableStateOf(true)
+            mutableStateOf(!AppConfig.filterAi)
         }
 
         LaunchedEffect(likeR18, likeR18G, likeAI) {
